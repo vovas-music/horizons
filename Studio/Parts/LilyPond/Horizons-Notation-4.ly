@@ -81,14 +81,14 @@ e,,1. |
 \break
 \bar "||"
 \mark \markup \sans \small \bold "C   Riff    0:31"
-a,,,4.~ a,,,4 a,,8~ a,,8 a,,4~ a,,4. |
+a,,,4.~ a,,,4 a,,4 a,,4~ a,,4. |
 a,,4. a,,4.~ a,,2. |
 e,,2.~ e,,4. e,,4.~ |
 e,,2. e,,4. e,,4. |
 \break
 d,,1. |
 d,,4. d,,4.~ d,,2. |
-c,,4 c,,8~ c,,4 c,,8~ c,,4. c,,4. |
+c,,4 c,,4. c,,8~ c,,4. c,,4. |
 e,,2. e,,4. e,,4. |
 \break
 \bar "||"
@@ -100,8 +100,8 @@ e,,4 e,,8 e,,4 e,,8~ e,,2. |
 \break
 d,,1.~ |
 d,,4. d,,4.~ d,,4. d,,4. |
-c,,4 c,,8~ c,,4 c,,8~ c,,2. |
-e,,4.~ e,,4 e,,8~ e,,4 e,,8~ e,,4. |
+c,,4 c,,4. c,,8~ c,,2. |
+e,,4.~ e,,4 e,,4. e,,8~ e,,4. |
 \break
 \bar "||"
 \mark \markup \sans \small \bold "E   Drop    1:03"
@@ -145,16 +145,16 @@ e,,1. |
 \bar "||"
 \mark \markup \sans \small \bold "J   Break    2:05"
 a,,4 r8 r4 a,,8 a,4. r4. |
-a,,4.~ a,,4 a,,8 c4 b,,8~ b,,8 a,,4 |
+a,,4.~ a,,4 a,,8 c4 b,,4 a,,4 |
 \break
-e,,4 e,,8~ e,,8 e,,4 r2. |
-e,4 b,,8 e,8 b,,4 c4 b,8~ b,8 g,4 |
+e,,4 e,,4 e,,4 r2. |
+e,4 b,,8 e,8 b,,4 c4 b,4 g,4 |
 \break
-d,,4 d,,8~ d,,8 d,,4 r4 d,8~ d,4. |
-d,,4 d,,8~ d,,8 d,,4 r2. |
+d,,4 d,,4 d,,4 r4 d,8~ d,4. |
+d,,4 d,,4 d,,4 r2. |
 \break
-c,,4 c,,8~ c,,8 c,,4 c,4 c,,8~ c,,8 c,,4 |
-r2. e,,4 d,,8~ d,,4 b,,8 |
+c,,4 c,,4 c,,4 c,4 c,,4 c,,4 |
+r2. e,,4 d,,4. b,,8 |
 \bar "||"
 \mark \markup \sans \small \bold "K   Coda    2:21"
 R1.*14 |

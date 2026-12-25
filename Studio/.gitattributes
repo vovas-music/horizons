@@ -1,0 +1,6 @@
+*.RPP text eol=lf
+*.lua text eol=lf
+*.jsonl text eol=lf
+*.mid binary
+*.pdf binary
+*.flac binary

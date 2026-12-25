@@ -2,25 +2,39 @@
 
 Vova Zakharov · Ghosts of Flesh · 2:48
 
-[Studio release](https://github.com/vovas-music/horizons/releases/tag/studio-band-v1)
+[Hybrid release](https://github.com/vovas-music/horizons/releases/tag/studio-hybrid-v1)
 ·
-[Play the full mix](https://github.com/vovas-music/horizons/releases/download/studio-band-v1/Horizons-Balanced.mp3)
+[Full mix](https://github.com/vovas-music/horizons/releases/download/studio-hybrid-v1/Horizons-Detail.mp3)
 ·
-[Instrumental](https://github.com/vovas-music/horizons/releases/download/studio-band-v1/Horizons-Balanced-Instrumental.mp3)
+[Instrumental](https://github.com/vovas-music/horizons/releases/download/studio-hybrid-v1/Horizons-Detail-Instrumental.mp3)
+·
+[REAPER package](https://github.com/vovas-music/horizons/releases/download/studio-hybrid-v1/Horizons-Hybrid.zip)
 
-The original session and album masters are at the root of this repository. The
-[Studio edition](Studio/) has a new instrumental performance and a guide vocal
-separated from the album. The guide contains harmonies, effects and a little
-instrumental bleed.
+The original session and album masters are at the root of this repository.
+[Studio](Studio/) holds the new instrumental performance, editable projects and
+score. The guide vocal was separated from the album.
 
-## Play or record
+## Open the session from a checkout
 
-Download
-[the REAPER package](https://github.com/vovas-music/horizons/releases/download/studio-band-v1/Horizons-Band.zip)
-and extract the entire folder. Start with **Balanced.RPP** for the revised
-guitar dynamics, wide pull-off lead and second kit. Mute **Guide vocal** to hear
-the band or record on **New vocal**. Playback uses the unmastered tracks at 44.1
-kHz. No plug-ins are required.
+Close REAPER. From this directory use Python 3.10 or later.
+
+```sh
+python3 Studio/setup.py
+```
+
+On Windows run `py -3 Studio/setup.py`. Rescan the printed VST3 path under
+**Preferences → Plug-ins → VST**. Open **Studio/Hybrid.RPP** for the revised
+mix. Switch any part to its MIDI instrument or route a live guitar through the
+same amp. For MIDI only use **Live.RPP** with `--live-only`. For playback
+without plug-ins use **Detail.RPP** with `--media-only`.
+
+[Setup and recording guide](Studio/README.md) · [Session source](Studio/Source/)
+·
+[Instrument and effect code](https://github.com/vzakharov/vovazakharov.com/tree/7156e91ecec0e20d75eaacfd790fdd35927130c4/studio/plugins)
+·
+[Blank studio kit](https://github.com/vovas-music/horizons/releases/download/studio-hybrid-v1/Studio-Starter.zip)
+
+## Earlier band sessions
 
 | Project                                 | Performance                                                    |
 | --------------------------------------- | -------------------------------------------------------------- |
@@ -29,34 +43,17 @@ kHz. No plug-ins are required.
 | [Alternate.RPP](Studio/Alternate.RPP)   | Second kit and wide lead with pull-offs at 2:08                |
 | [Tight kit.RPP](Studio/Tight%20kit.RPP) | Shorter kick contact, fewer hat strokes and the same wide lead |
 
-The four projects share the [14-track MIDI](Studio/Horizons.mid). Expand the
-folders to find the muted note lanes and eight direct recordings. The stereo
-prints carry the performance details. MIDI edits require a fresh render. Use the
-[Studio source](https://github.com/vzakharov/vovazakharov.com/tree/d4e506a8c4c3a840c444919652bd1a85fc15bc74/studio)
-for instruments, reamping and mastering.
-
-To recreate the listening master, render the whole Balanced project from zero at
-unity gain to a fresh stereo `Tracking.wav` at 44.1 kHz without normalization.
-In the source tree's `studio` folder, install the Python requirements and run
-
-```sh
-python -m offline.rebalance ../Tracking.wav --master ../Balanced.wav
-```
-
 The
-[mix guide](https://github.com/vzakharov/vovazakharov.com/blob/d4e506a8c4c3a840c444919652bd1a85fc15bc74/studio/offline/README.md#balanced-mix)
-covers replacement guitar takes and the print routing.
-
-For a checkout, put the archive's `Media`, `Alternates` and `Balanced`
-directories inside `Studio` beside the projects. Run `sha256sum -c media.sha256`
-there to check the recordings. All project paths are relative.
+[Band release](https://github.com/vovas-music/horizons/releases/tag/studio-band-v1)
+preserves all four earlier projects and masters.
 
 ## Play the parts
 
 [Guitar TAB in E](Studio/Parts/Horizons-TAB-E.pdf) ·
 [Guitar TAB in C♯](Studio/Parts/Horizons-TAB-Cs.pdf) ·
 [Bass TAB](Studio/Parts/Horizons-TAB-Bass.pdf) ·
-[Staff notation](Studio/Parts/Horizons-Notation.pdf)
+[Staff notation](Studio/Parts/Horizons-Notation.pdf) ·
+[Ensemble score](Studio/Parts/Ensemble/Horizons-Score.pdf)
 
 Both guitar books sound in A minor without a capo. The bass uses five-string
 drop A for the low A0. The [editable parts](Studio/Parts/) include MusicXML and

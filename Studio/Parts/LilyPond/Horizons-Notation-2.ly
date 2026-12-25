@@ -82,25 +82,25 @@ R1.*8 |
 \bar "||"
 \mark \markup \sans \small \bold "C   Riff    0:31"
 <a, e a>4 <a, e>8 <a, e a>4 <a, e>8 <a, e a>4 <a, e>8 <a, e a>4 <a, e>8 |
-<a, e a>4 <a, e>8 <a, e a>4 <a, e>8 <a, e a>4 <a,~ e~ a~>8 <a, e a>4 <a, e>8 |
-<e,~ b,~ e~ b~>4. <e, b, e b>4 <e,~ b,~ e~ b~>8 <e, b, e b>4 <e, b,>8 <e, b, e b>4 <e, b,>8 |
+<a, e a>4 <a, e>8 <a, e a>4 <a, e>8 <a, e a>4 <a, e a>4. <a, e>8 |
+<e,~ b,~ e~ b~>4. <e, b, e b>4 <e, b, e b>4. <e, b,>8 <e, b, e b>4 <e, b,>8 |
 <e, b, e b>4 <e, b,>8 <e, b, e b>4 <e, b,>8 <e, b, e b>4 <e, b,>8 <e, b, e b>4. |
 \break
-<d a d'>4 <d~ a~ d'~>8 <d a d'>4 <d a>8 <d a d'>4 <d a>8 <d a d'>4 <d a>8 |
-<d a d'>4 <d a>8 <d a d'>4 <d a>8 <d a d'>4 <d~ a~ d'~>8 <d a d'>4 <d a>8 |
-<c g c'>4 <c g>8 <c g c'>4. <c g c'>4 <c~ g~ c'~>8 <c g c'>4 <c g>8 |
+<d a d'>4 <d a d'>4. <d a>8 <d a d'>4 <d a>8 <d a d'>4 <d a>8 |
+<d a d'>4 <d a>8 <d a d'>4 <d a>8 <d a d'>4 <d a d'>4. <d a>8 |
+<c g c'>4 <c g>8 <c g c'>4. <c g c'>4 <c g c'>4. <c g>8 |
 <c g c'>4 <e, b,>8 <e,~ b,~ e~ b~>4. <e, b, e b>4 <e, b,>8 <e, b, e b>4 <e, b,>8 |
 \break
 \bar "||"
 \mark \markup \sans \small \bold "D   Repeat    0:47"
-<a,~ e~ a~>4. <a, e a>4 <a,~ e~ a~>8 <a, e a>4 <a, e>8 <a, e a>4. |
+<a,~ e~ a~>4. <a, e a>4 <a, e a>4. <a, e>8 <a, e a>4. |
 <a, e a>4 <a, e>8 <a, e a>4. <a, e a>4 <a, e>8 <a, e a>4 <a, e>8 |
 <e, b, e b>4 <e, b,>8 <e, b, e b>4 <e, b,>8 <e, b, e b>4 <e, b,>8 <e, b, e b>4 <e, b,>8 |
 <e, b, e b>4 <e,~ b,~ e~ b~>8 <e, b, e b>4. <e, b, e b>4 <e, b,>8 <e, b, e b>4 <e, b,>8 |
 \break
-<d a d'>4 <d a>8 <d a d'>4 <d~ a~ d'~>8 <d a d'>4 <d a>8 <d a d'>4 <d a>8 |
+<d a d'>4 <d a>8 <d a d'>4 <d a d'>4. <d a>8 <d a d'>4 <d a>8 |
 <d a d'>4. <d a d'>4. <d a d'>4 <d a>8 <d a d'>4. |
-<c g c'>4. <c g c'>4 <c~ g~ c'~>8 <c g c'>4 <c g>8 <c g c'>4. |
+<c g c'>4. <c g c'>4 <c g c'>4. <c g>8 <c g c'>4. |
 <c g c'>4 <e,~ b,~ e~ b~>8 <e,~ b,~ e~ b~>4. <e, b, e b>2. |
 \break
 \bar "||"
@@ -112,15 +112,15 @@ R1.*3 |
 r2. <a e'>2. |
 \break
 <d' f'>4 <d'~ e'~ a'~>8 <d' e' a'>4. <d'~ e'~>4. <d' e'>8 <d' e'>4 |
-<d' e' a'>4 <a~ e'~>8 <a e'>4. <d' e'>4 <a~ c'~ e'~>8 <a c' e'>8 <a e'>4 |
+<d' e' a'>4 <a~ e'~>8 <a e'>4. <d' e'>4 <a c' e'>4 <a e'>4 |
 <c'~ e'~ g'~>4. <c' e' g'>8 <e' g'>4 <c' e' g'>4 <c'~ g'~>8 <c' g'>4. |
 R1.*1 |
 \pageBreak
 \bar "||"
 \mark \markup \sans \small \bold "G   Chorus    1:34"
-<a,~ e~ a~>2. <a, e a>4 <b,~ fis~>8 <b, fis>8 <c g>4 |
+<a,~ e~ a~>2. <a, e a>4 <b, fis>4 <c g>4 |
 <a, e a>4. <a, e>4 <a,~ e~>8 <a, e>2. |
-<e,~ b,~ e~ b~>4. <e, b, e b>8 <e,~ b,~>4 <e, b,>8 <e,~ b,~>4 <e, b,>8 <e, b,>4 |
+<e,~ b,~ e~ b~>4. <e, b, e b>8 <e, b,>4. <e, b,>4. <e, b,>4 |
 <e,~ b,~ e~ b~>4. <e, b, e b>4 <e, b,>8 <e, b,>2. |
 \break
 <d a d' f'>2. <d a>2. |
@@ -132,7 +132,7 @@ R1.*1 |
 \mark \markup \sans \small \bold "H   Chorus II    1:50"
 <a,~ e~ a~>4. <a, e a>4 <a,~ e~>8 <a, e>2. |
 <a, e a>4. <a, e>4 <a,~ e~>8 <a, e>2. |
-<e, b, e b>4. <e, b,>4 <e,~ b,~>8 <e, b,>4 <e,~ b,~>8 <e, b,>4. |
+<e, b, e b>4. <e, b,>4 <e, b,>4. <e,~ b,~>8 <e, b,>4. |
 <e, b, e b>2. <e, b,>4. <e, b,>4 <e, b,>8 |
 \break
 <d~ a~ d'~>2. <d~ a~ d'~>4. <d a d'>4 <d a>8 |
@@ -142,15 +142,15 @@ R1.*1 |
 \break
 \bar "||"
 \mark \markup \sans \small \bold "J   Break    2:05"
-<e b>8 <a, e a>8 <a,~ e~ a~>8 <a, e a>8 <a, e a>4 <a c' e'>2. |
-<a, a c'>4 <a, e a>8 <a, e a>4. <c g c'>4 b8~ b8 a4 |
-<e, b, e b>4 <b,~ e~ b~>8 <b, e b>8 <e,~ b,~ e~ b~>4 <e, b, e b>8 r4 r4. |
-<f f'>4 <e~ b~>8 <e b>4. c'4 b8~ b8 <g d'>4 |
+<e b>8 <a, e a>8 <a, e a>4 <a, e a>4 <a c' e'>2. |
+<a, a c'>4 <a, e a>8 <a, e a>4. <c g c'>4 b4 a4 |
+<e, b, e b>4 <b, e b>4 <e, b, e b>4. r4 r4. |
+<f f'>4 <e~ b~>8 <e b>4. c'4 b4 <g d'>4 |
 \break
-<d' f'>4 <a~ d'~>8 <a d'>8 <a d' f'>4 <a d'>4 <a~ d'~ f'~>8 <a~ d'~ f'~>4. |
+<d' f'>4 <a d'>4 <a d' f'>4 <a d'>4 <a~ d'~ f'~>8 <a~ d'~ f'~>4. |
 <a d' f'>2. r2. |
-<g c'>4 <g~ c'~>8 <g c'>8 <g c'>4 c'4 <g~ c'~>8 <g c'>8 g4 |
-r4. r8 c'4 <b e'>4 b8~ b8 <b d'>4 |
+<g c'>4 <g c'>4 <g c'>4 c'4 <g c'>4 g4 |
+r4. r8 c'4 <b e'>4 b4 <b d'>4 |
 \break
 \bar "||"
 \mark \markup \sans \small \bold "K   Coda    2:21"

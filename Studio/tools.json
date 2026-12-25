@@ -1,0 +1,10 @@
+{
+  "revision": "7156e91ecec0e20d75eaacfd790fdd35927130c4",
+  "files": {
+    "hybrid.py": "f3126730b65fd619962a5b7b7c92cc3f583310969f9ec209449fbe0103981a99",
+    "session.py": "ad9144f33f23660b57a3def90f814c09bd381a541de986200b03ed98e205c071",
+    "performance.py": "1198997bbe58d96be00acec139fd464b6033b302a30d3580d52c34bcaa046440",
+    "plugins/catalog.py": "cc0d96d6c122bc2df33de8e3715df982ae61d6e9e609c8691764be20246e9894",
+    "switch.lua": "acf25fb4ed8ff6f09d9001e14bfc9d93e6ab27e57fce1b1fe472d83c602203f1"
+  }
+}

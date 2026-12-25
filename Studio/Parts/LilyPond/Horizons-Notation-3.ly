@@ -68,16 +68,16 @@ music = {
 \tempo 4. = 123
 \mark \markup \sans \small \bold "J   Break    2:05"
 <a, e>2. <a,~ e~>4. <a, e>8 r4 |
-<a, e>4 <a,~ e~>8 <a, e>8 <a, e>4 <c~ g~>4. <c g>8 r4 |
+<a, e>4 <a, e>4 <a, e>4 <c~ g~>4. <c g>8 r4 |
 \break
-<e, b,>4 <e,~ b,~>8 <e, b,>8 <e, b,>4 <e, b,>2. |
-<e,~ b,~>4. <e, b,>8 r4 <c g>4 <b,~ fis~>8 <b, fis>8 <g, d>4 |
+<e, b,>4 <e, b,>4 <e, b,>4 <e, b,>2. |
+<e,~ b,~>4. <e, b,>8 r4 <c g>4 <b, fis>4 <g, d>4 |
 \break
-<d a>4 <d~ a~>8 <d a>8 <d a>4 r4 <d~ a~>8 <d a>4. |
-<d a>4 <d~ a~>8 <d a>8 <d a>4 r2. |
+<d a>4 <d a>4 <d a>4 r4 <d~ a~>8 <d a>4. |
+<d a>4 <d a>4 <d a>4 r2. |
 \break
-<c g>4 <c~ g~>8 <c g>8 <c g>4 <c g>4 <c~ g~>8 <c g>8 <c g>4 |
-<e, b,>4 <e,~ b,~>8 <e, b,>8 <e, b,>4 <e, b,>4 <d~ a~>8 <d a>8 <b, fis>4 |
+<c g>4 <c g>4 <c g>4 <c g>4 <c g>4 <c g>4 |
+<e, b,>4 <e, b,>4 <e, b,>4 <e, b,>4 <d a>4 <b, fis>4 |
 \bar "|." }
 \score {
 \new Staff { \clef "treble_8" \key a \minor \music }

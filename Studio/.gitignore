@@ -4,3 +4,8 @@
 *.rpp-bak
 *.RPP-bak
 *.reapeaks
+/Detail/
+/build/
+/.venv/
+__pycache__/
+*.zip

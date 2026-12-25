@@ -30,6 +30,11 @@ a tie without picking again. A number above a long rest counts the bars
 to wait. The section labels include times in the recording. The break
 begins at bar 65, about two minutes and five seconds in.
 
+Count four dotted-quarter beats in 12/8. Short syncopations use a single
+quarter or dotted quarter. At bar 49 hold the opening chord across the
+midpoint. The tie marks where beat three starts. In bar 51 play the two
+dotted-quarter chords as separate strokes.
+
 Edit the parts
 
 Each MusicXML 4.0 file covers all 86 bars. The three tablature files
