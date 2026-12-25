@@ -30,7 +30,7 @@ without plug-ins use **Detail.RPP** with `--media-only`.
 
 [Setup and recording guide](Studio/README.md) · [Session source](Studio/Source/)
 ·
-[Instrument and effect code](https://github.com/vzakharov/vovazakharov.com/tree/7156e91ecec0e20d75eaacfd790fdd35927130c4/studio/plugins)
+[Instrument and effect code](https://github.com/vzakharov/vovazakharov.com/tree/57db0c5f8c017084a0457fb4c289d4ea34205369/studio/plugins)
 ·
 [Blank studio kit](https://github.com/vovas-music/horizons/releases/download/studio-hybrid-v1/Studio-Starter.zip)
 
@@ -48,6 +48,10 @@ The
 preserves all four earlier projects and masters.
 
 ## Play the parts
+
+[Drum chart with kit key](Studio/Parts/Horizons-Drums.pdf) ·
+[Drum MusicXML](Studio/Parts/Horizons-Drums.musicxml) ·
+[Drum MIDI](Studio/Parts/Horizons-Drums.mid)
 
 [Guitar TAB in E](Studio/Parts/Horizons-TAB-E.pdf) ·
 [Guitar TAB in C♯](Studio/Parts/Horizons-TAB-Cs.pdf) ·

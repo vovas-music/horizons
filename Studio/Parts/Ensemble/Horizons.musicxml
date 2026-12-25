@@ -15189,6 +15189,7 @@
         </time>
         <clef>
           <sign>percussion</sign>
+          <line>3</line>
         </clef>
       </attributes>
       <note>
@@ -15280,7 +15281,7 @@
       <note>
         <chord />
         <unpitched>
-          <display-step>A</display-step>
+          <display-step>G</display-step>
           <display-octave>5</display-octave>
         </unpitched>
         <duration>6</duration>
@@ -15329,7 +15330,7 @@
       <note>
         <chord />
         <unpitched>
-          <display-step>A</display-step>
+          <display-step>G</display-step>
           <display-octave>5</display-octave>
         </unpitched>
         <duration>6</duration>
@@ -15378,7 +15379,7 @@
       <note>
         <chord />
         <unpitched>
-          <display-step>A</display-step>
+          <display-step>G</display-step>
           <display-octave>5</display-octave>
         </unpitched>
         <duration>6</duration>
@@ -15427,7 +15428,7 @@
       <note>
         <chord />
         <unpitched>
-          <display-step>A</display-step>
+          <display-step>G</display-step>
           <display-octave>5</display-octave>
         </unpitched>
         <duration>6</duration>
@@ -15466,7 +15467,7 @@
       <note>
         <chord />
         <unpitched>
-          <display-step>A</display-step>
+          <display-step>G</display-step>
           <display-octave>5</display-octave>
         </unpitched>
         <duration>4</duration>
@@ -15673,7 +15674,7 @@
       <note>
         <chord />
         <unpitched>
-          <display-step>A</display-step>
+          <display-step>G</display-step>
           <display-octave>5</display-octave>
         </unpitched>
         <duration>4</duration>
@@ -15725,7 +15726,7 @@
       <note>
         <chord />
         <unpitched>
-          <display-step>G</display-step>
+          <display-step>E</display-step>
           <display-octave>5</display-octave>
         </unpitched>
         <duration>4</duration>
@@ -15779,7 +15780,7 @@
       <note>
         <chord />
         <unpitched>
-          <display-step>G</display-step>
+          <display-step>E</display-step>
           <display-octave>5</display-octave>
         </unpitched>
         <duration>4</duration>
@@ -15831,7 +15832,7 @@
       <note>
         <chord />
         <unpitched>
-          <display-step>G</display-step>
+          <display-step>E</display-step>
           <display-octave>5</display-octave>
         </unpitched>
         <duration>4</duration>
@@ -15885,7 +15886,7 @@
       <note>
         <chord />
         <unpitched>
-          <display-step>G</display-step>
+          <display-step>E</display-step>
           <display-octave>5</display-octave>
         </unpitched>
         <duration>4</duration>
@@ -15937,7 +15938,7 @@
       <note>
         <chord />
         <unpitched>
-          <display-step>G</display-step>
+          <display-step>E</display-step>
           <display-octave>5</display-octave>
         </unpitched>
         <duration>4</duration>
@@ -15991,7 +15992,7 @@
       <note>
         <chord />
         <unpitched>
-          <display-step>G</display-step>
+          <display-step>E</display-step>
           <display-octave>5</display-octave>
         </unpitched>
         <duration>4</duration>
@@ -16043,7 +16044,7 @@
       <note>
         <chord />
         <unpitched>
-          <display-step>G</display-step>
+          <display-step>E</display-step>
           <display-octave>5</display-octave>
         </unpitched>
         <duration>4</duration>
@@ -16107,7 +16108,7 @@
       <note>
         <chord />
         <unpitched>
-          <display-step>A</display-step>
+          <display-step>G</display-step>
           <display-octave>5</display-octave>
         </unpitched>
         <duration>4</duration>
@@ -16159,7 +16160,7 @@
       <note>
         <chord />
         <unpitched>
-          <display-step>G</display-step>
+          <display-step>E</display-step>
           <display-octave>5</display-octave>
         </unpitched>
         <duration>4</duration>
@@ -16190,7 +16191,7 @@
       </note>
       <note>
         <unpitched>
-          <display-step>G</display-step>
+          <display-step>E</display-step>
           <display-octave>5</display-octave>
         </unpitched>
         <duration>2</duration>
@@ -16224,7 +16225,7 @@
       <note>
         <chord />
         <unpitched>
-          <display-step>G</display-step>
+          <display-step>E</display-step>
           <display-octave>5</display-octave>
         </unpitched>
         <duration>4</duration>
@@ -16276,7 +16277,7 @@
       <note>
         <chord />
         <unpitched>
-          <display-step>G</display-step>
+          <display-step>E</display-step>
           <display-octave>5</display-octave>
         </unpitched>
         <duration>4</duration>
@@ -16307,7 +16308,7 @@
       </note>
       <note>
         <unpitched>
-          <display-step>G</display-step>
+          <display-step>E</display-step>
           <display-octave>5</display-octave>
         </unpitched>
         <duration>2</duration>
@@ -16341,7 +16342,7 @@
       <note>
         <chord />
         <unpitched>
-          <display-step>A</display-step>
+          <display-step>G</display-step>
           <display-octave>5</display-octave>
         </unpitched>
         <duration>4</duration>
@@ -16372,7 +16373,7 @@
       </note>
       <note>
         <unpitched>
-          <display-step>G</display-step>
+          <display-step>E</display-step>
           <display-octave>5</display-octave>
         </unpitched>
         <duration>2</duration>
@@ -16404,7 +16405,7 @@
       <note>
         <chord />
         <unpitched>
-          <display-step>G</display-step>
+          <display-step>E</display-step>
           <display-octave>5</display-octave>
         </unpitched>
         <duration>4</duration>
@@ -16458,7 +16459,7 @@
       <note>
         <chord />
         <unpitched>
-          <display-step>G</display-step>
+          <display-step>E</display-step>
           <display-octave>5</display-octave>
         </unpitched>
         <duration>4</duration>
@@ -16510,7 +16511,7 @@
       <note>
         <chord />
         <unpitched>
-          <display-step>G</display-step>
+          <display-step>E</display-step>
           <display-octave>5</display-octave>
         </unpitched>
         <duration>2</duration>
@@ -16531,7 +16532,7 @@
       </note>
       <note>
         <unpitched>
-          <display-step>G</display-step>
+          <display-step>E</display-step>
           <display-octave>5</display-octave>
         </unpitched>
         <duration>1</duration>
@@ -16628,7 +16629,7 @@
       <note>
         <chord />
         <unpitched>
-          <display-step>A</display-step>
+          <display-step>G</display-step>
           <display-octave>5</display-octave>
         </unpitched>
         <duration>4</duration>
@@ -16659,7 +16660,7 @@
       </note>
       <note>
         <unpitched>
-          <display-step>G</display-step>
+          <display-step>E</display-step>
           <display-octave>5</display-octave>
         </unpitched>
         <duration>2</duration>
@@ -16691,7 +16692,7 @@
       <note>
         <chord />
         <unpitched>
-          <display-step>G</display-step>
+          <display-step>E</display-step>
           <display-octave>5</display-octave>
         </unpitched>
         <duration>4</duration>
@@ -16722,7 +16723,7 @@
       </note>
       <note>
         <unpitched>
-          <display-step>G</display-step>
+          <display-step>E</display-step>
           <display-octave>5</display-octave>
         </unpitched>
         <duration>2</duration>
@@ -16756,7 +16757,7 @@
       <note>
         <chord />
         <unpitched>
-          <display-step>G</display-step>
+          <display-step>E</display-step>
           <display-octave>5</display-octave>
         </unpitched>
         <duration>4</duration>
@@ -16787,7 +16788,7 @@
       </note>
       <note>
         <unpitched>
-          <display-step>G</display-step>
+          <display-step>E</display-step>
           <display-octave>5</display-octave>
         </unpitched>
         <duration>2</duration>
@@ -16819,7 +16820,7 @@
       <note>
         <chord />
         <unpitched>
-          <display-step>G</display-step>
+          <display-step>E</display-step>
           <display-octave>5</display-octave>
         </unpitched>
         <duration>4</duration>
@@ -16873,7 +16874,7 @@
       <note>
         <chord />
         <unpitched>
-          <display-step>A</display-step>
+          <display-step>G</display-step>
           <display-octave>5</display-octave>
         </unpitched>
         <duration>4</duration>
@@ -16925,7 +16926,7 @@
       <note>
         <chord />
         <unpitched>
-          <display-step>G</display-step>
+          <display-step>E</display-step>
           <display-octave>5</display-octave>
         </unpitched>
         <duration>4</duration>
@@ -16979,7 +16980,7 @@
       <note>
         <chord />
         <unpitched>
-          <display-step>G</display-step>
+          <display-step>E</display-step>
           <display-octave>5</display-octave>
         </unpitched>
         <duration>4</duration>
@@ -17031,7 +17032,7 @@
       <note>
         <chord />
         <unpitched>
-          <display-step>G</display-step>
+          <display-step>E</display-step>
           <display-octave>5</display-octave>
         </unpitched>
         <duration>4</duration>
@@ -17095,7 +17096,7 @@
       <note>
         <chord />
         <unpitched>
-          <display-step>G</display-step>
+          <display-step>E</display-step>
           <display-octave>5</display-octave>
         </unpitched>
         <duration>4</duration>
@@ -17147,7 +17148,7 @@
       <note>
         <chord />
         <unpitched>
-          <display-step>G</display-step>
+          <display-step>E</display-step>
           <display-octave>5</display-octave>
         </unpitched>
         <duration>4</duration>
@@ -17178,7 +17179,7 @@
       </note>
       <note>
         <unpitched>
-          <display-step>G</display-step>
+          <display-step>E</display-step>
           <display-octave>5</display-octave>
         </unpitched>
         <duration>2</duration>
@@ -17212,7 +17213,7 @@
       <note>
         <chord />
         <unpitched>
-          <display-step>G</display-step>
+          <display-step>E</display-step>
           <display-octave>5</display-octave>
         </unpitched>
         <duration>4</duration>
@@ -17264,7 +17265,7 @@
       <note>
         <chord />
         <unpitched>
-          <display-step>G</display-step>
+          <display-step>E</display-step>
           <display-octave>5</display-octave>
         </unpitched>
         <duration>4</duration>
@@ -17328,7 +17329,7 @@
       <note>
         <chord />
         <unpitched>
-          <display-step>A</display-step>
+          <display-step>G</display-step>
           <display-octave>5</display-octave>
         </unpitched>
         <duration>4</duration>
@@ -17380,7 +17381,7 @@
       <note>
         <chord />
         <unpitched>
-          <display-step>G</display-step>
+          <display-step>E</display-step>
           <display-octave>5</display-octave>
         </unpitched>
         <duration>4</duration>
@@ -17411,7 +17412,7 @@
       </note>
       <note>
         <unpitched>
-          <display-step>G</display-step>
+          <display-step>E</display-step>
           <display-octave>5</display-octave>
         </unpitched>
         <duration>2</duration>
@@ -17510,7 +17511,7 @@
       </note>
       <note>
         <unpitched>
-          <display-step>G</display-step>
+          <display-step>E</display-step>
           <display-octave>5</display-octave>
         </unpitched>
         <duration>2</duration>
@@ -17548,7 +17549,7 @@
       <note>
         <chord />
         <unpitched>
-          <display-step>A</display-step>
+          <display-step>G</display-step>
           <display-octave>5</display-octave>
         </unpitched>
         <duration>6</duration>
@@ -17984,7 +17985,7 @@
       <note>
         <chord />
         <unpitched>
-          <display-step>A</display-step>
+          <display-step>G</display-step>
           <display-octave>5</display-octave>
         </unpitched>
         <duration>6</duration>
@@ -18013,7 +18014,7 @@
       </note>
       <note>
         <unpitched>
-          <display-step>G</display-step>
+          <display-step>E</display-step>
           <display-octave>5</display-octave>
         </unpitched>
         <duration>2</duration>
@@ -18044,7 +18045,7 @@
       <note>
         <chord />
         <unpitched>
-          <display-step>G</display-step>
+          <display-step>E</display-step>
           <display-octave>5</display-octave>
         </unpitched>
         <duration>4</duration>
@@ -18055,7 +18056,7 @@
       </note>
       <note>
         <unpitched>
-          <display-step>G</display-step>
+          <display-step>E</display-step>
           <display-octave>5</display-octave>
         </unpitched>
         <duration>2</duration>
@@ -18072,7 +18073,7 @@
       </note>
       <note>
         <unpitched>
-          <display-step>G</display-step>
+          <display-step>E</display-step>
           <display-octave>5</display-octave>
         </unpitched>
         <duration>4</duration>
@@ -18093,7 +18094,7 @@
       </note>
       <note>
         <unpitched>
-          <display-step>G</display-step>
+          <display-step>E</display-step>
           <display-octave>5</display-octave>
         </unpitched>
         <duration>2</duration>
@@ -18110,7 +18111,7 @@
       </note>
       <note>
         <unpitched>
-          <display-step>G</display-step>
+          <display-step>E</display-step>
           <display-octave>5</display-octave>
         </unpitched>
         <duration>4</duration>
@@ -18134,7 +18135,7 @@
       <note>
         <chord />
         <unpitched>
-          <display-step>G</display-step>
+          <display-step>E</display-step>
           <display-octave>5</display-octave>
         </unpitched>
         <duration>4</duration>
@@ -18145,7 +18146,7 @@
       </note>
       <note>
         <unpitched>
-          <display-step>G</display-step>
+          <display-step>E</display-step>
           <display-octave>5</display-octave>
         </unpitched>
         <duration>2</duration>
@@ -18162,7 +18163,7 @@
       </note>
       <note>
         <unpitched>
-          <display-step>G</display-step>
+          <display-step>E</display-step>
           <display-octave>5</display-octave>
         </unpitched>
         <duration>4</duration>
@@ -18183,7 +18184,7 @@
       </note>
       <note>
         <unpitched>
-          <display-step>G</display-step>
+          <display-step>E</display-step>
           <display-octave>5</display-octave>
         </unpitched>
         <duration>2</duration>
@@ -18200,7 +18201,7 @@
       </note>
       <note>
         <unpitched>
-          <display-step>G</display-step>
+          <display-step>E</display-step>
           <display-octave>5</display-octave>
         </unpitched>
         <duration>4</duration>
@@ -18225,7 +18226,7 @@
       <note>
         <chord />
         <unpitched>
-          <display-step>G</display-step>
+          <display-step>E</display-step>
           <display-octave>5</display-octave>
         </unpitched>
         <duration>6</duration>
@@ -18268,7 +18269,7 @@
       <note>
         <chord />
         <unpitched>
-          <display-step>A</display-step>
+          <display-step>G</display-step>
           <display-octave>5</display-octave>
         </unpitched>
         <duration>6</duration>
@@ -18299,7 +18300,7 @@
       <note>
         <chord />
         <unpitched>
-          <display-step>G</display-step>
+          <display-step>E</display-step>
           <display-octave>5</display-octave>
         </unpitched>
         <duration>6</duration>
@@ -18332,7 +18333,7 @@
       <note>
         <chord />
         <unpitched>
-          <display-step>G</display-step>
+          <display-step>E</display-step>
           <display-octave>5</display-octave>
         </unpitched>
         <duration>6</duration>
@@ -18363,7 +18364,7 @@
       <note>
         <chord />
         <unpitched>
-          <display-step>G</display-step>
+          <display-step>E</display-step>
           <display-octave>5</display-octave>
         </unpitched>
         <duration>6</duration>
@@ -18396,7 +18397,7 @@
       <note>
         <chord />
         <unpitched>
-          <display-step>G</display-step>
+          <display-step>E</display-step>
           <display-octave>5</display-octave>
         </unpitched>
         <duration>6</duration>
@@ -18427,7 +18428,7 @@
       <note>
         <chord />
         <unpitched>
-          <display-step>G</display-step>
+          <display-step>E</display-step>
           <display-octave>5</display-octave>
         </unpitched>
         <duration>6</duration>
@@ -18460,7 +18461,7 @@
       <note>
         <chord />
         <unpitched>
-          <display-step>G</display-step>
+          <display-step>E</display-step>
           <display-octave>5</display-octave>
         </unpitched>
         <duration>6</duration>
@@ -18491,7 +18492,7 @@
       <note>
         <chord />
         <unpitched>
-          <display-step>A</display-step>
+          <display-step>G</display-step>
           <display-octave>5</display-octave>
         </unpitched>
         <duration>6</duration>
@@ -18533,7 +18534,7 @@
       <note>
         <chord />
         <unpitched>
-          <display-step>A</display-step>
+          <display-step>G</display-step>
           <display-octave>5</display-octave>
         </unpitched>
         <duration>6</duration>
@@ -18564,7 +18565,7 @@
       <note>
         <chord />
         <unpitched>
-          <display-step>G</display-step>
+          <display-step>E</display-step>
           <display-octave>5</display-octave>
         </unpitched>
         <duration>6</duration>
@@ -18597,7 +18598,7 @@
       <note>
         <chord />
         <unpitched>
-          <display-step>G</display-step>
+          <display-step>E</display-step>
           <display-octave>5</display-octave>
         </unpitched>
         <duration>6</duration>
@@ -18615,7 +18616,7 @@
       </note>
       <note>
         <unpitched>
-          <display-step>G</display-step>
+          <display-step>E</display-step>
           <display-octave>5</display-octave>
         </unpitched>
         <duration>4</duration>
@@ -18638,7 +18639,7 @@
       <note>
         <chord />
         <unpitched>
-          <display-step>G</display-step>
+          <display-step>E</display-step>
           <display-octave>5</display-octave>
         </unpitched>
         <duration>6</duration>
@@ -18671,7 +18672,7 @@
       <note>
         <chord />
         <unpitched>
-          <display-step>G</display-step>
+          <display-step>E</display-step>
           <display-octave>5</display-octave>
         </unpitched>
         <duration>6</duration>
@@ -18689,7 +18690,7 @@
       </note>
       <note>
         <unpitched>
-          <display-step>G</display-step>
+          <display-step>E</display-step>
           <display-octave>5</display-octave>
         </unpitched>
         <duration>4</duration>
@@ -18712,7 +18713,7 @@
       <note>
         <chord />
         <unpitched>
-          <display-step>G</display-step>
+          <display-step>E</display-step>
           <display-octave>5</display-octave>
         </unpitched>
         <duration>6</duration>
@@ -18745,7 +18746,7 @@
       <note>
         <chord />
         <unpitched>
-          <display-step>G</display-step>
+          <display-step>E</display-step>
           <display-octave>5</display-octave>
         </unpitched>
         <duration>6</duration>
@@ -18776,7 +18777,7 @@
       <note>
         <chord />
         <unpitched>
-          <display-step>G</display-step>
+          <display-step>E</display-step>
           <display-octave>5</display-octave>
         </unpitched>
         <duration>6</duration>
@@ -18812,7 +18813,7 @@
       <note>
         <chord />
         <unpitched>
-          <display-step>A</display-step>
+          <display-step>G</display-step>
           <display-octave>5</display-octave>
         </unpitched>
         <duration>6</duration>
@@ -18843,7 +18844,7 @@
       <note>
         <chord />
         <unpitched>
-          <display-step>G</display-step>
+          <display-step>E</display-step>
           <display-octave>5</display-octave>
         </unpitched>
         <duration>6</duration>
@@ -18876,7 +18877,7 @@
       <note>
         <chord />
         <unpitched>
-          <display-step>G</display-step>
+          <display-step>E</display-step>
           <display-octave>5</display-octave>
         </unpitched>
         <duration>6</duration>
@@ -18907,7 +18908,7 @@
       <note>
         <chord />
         <unpitched>
-          <display-step>G</display-step>
+          <display-step>E</display-step>
           <display-octave>5</display-octave>
         </unpitched>
         <duration>6</duration>
@@ -18925,7 +18926,7 @@
       </note>
       <note>
         <unpitched>
-          <display-step>G</display-step>
+          <display-step>E</display-step>
           <display-octave>5</display-octave>
         </unpitched>
         <duration>4</duration>
@@ -18950,7 +18951,7 @@
       <note>
         <chord />
         <unpitched>
-          <display-step>G</display-step>
+          <display-step>E</display-step>
           <display-octave>5</display-octave>
         </unpitched>
         <duration>6</duration>
@@ -18968,7 +18969,7 @@
       </note>
       <note>
         <unpitched>
-          <display-step>G</display-step>
+          <display-step>E</display-step>
           <display-octave>5</display-octave>
         </unpitched>
         <duration>4</duration>
@@ -18991,7 +18992,7 @@
       <note>
         <chord />
         <unpitched>
-          <display-step>G</display-step>
+          <display-step>E</display-step>
           <display-octave>5</display-octave>
         </unpitched>
         <duration>6</duration>
@@ -19009,7 +19010,7 @@
       </note>
       <note>
         <unpitched>
-          <display-step>G</display-step>
+          <display-step>E</display-step>
           <display-octave>5</display-octave>
         </unpitched>
         <duration>4</duration>
@@ -19034,7 +19035,7 @@
       <note>
         <chord />
         <unpitched>
-          <display-step>G</display-step>
+          <display-step>E</display-step>
           <display-octave>5</display-octave>
         </unpitched>
         <duration>6</duration>
@@ -19052,7 +19053,7 @@
       </note>
       <note>
         <unpitched>
-          <display-step>G</display-step>
+          <display-step>E</display-step>
           <display-octave>5</display-octave>
         </unpitched>
         <duration>4</duration>
@@ -19075,7 +19076,7 @@
       <note>
         <chord />
         <unpitched>
-          <display-step>A</display-step>
+          <display-step>G</display-step>
           <display-octave>5</display-octave>
         </unpitched>
         <duration>6</duration>
@@ -19117,7 +19118,7 @@
       <note>
         <chord />
         <unpitched>
-          <display-step>A</display-step>
+          <display-step>G</display-step>
           <display-octave>5</display-octave>
         </unpitched>
         <duration>6</duration>
@@ -19148,7 +19149,7 @@
       <note>
         <chord />
         <unpitched>
-          <display-step>G</display-step>
+          <display-step>E</display-step>
           <display-octave>5</display-octave>
         </unpitched>
         <duration>6</duration>
@@ -19181,7 +19182,7 @@
       <note>
         <chord />
         <unpitched>
-          <display-step>G</display-step>
+          <display-step>E</display-step>
           <display-octave>5</display-octave>
         </unpitched>
         <duration>6</duration>
@@ -19212,7 +19213,7 @@
       <note>
         <chord />
         <unpitched>
-          <display-step>G</display-step>
+          <display-step>E</display-step>
           <display-octave>5</display-octave>
         </unpitched>
         <duration>6</duration>
@@ -19245,7 +19246,7 @@
       <note>
         <chord />
         <unpitched>
-          <display-step>G</display-step>
+          <display-step>E</display-step>
           <display-octave>5</display-octave>
         </unpitched>
         <duration>6</duration>
@@ -19276,7 +19277,7 @@
       <note>
         <chord />
         <unpitched>
-          <display-step>G</display-step>
+          <display-step>E</display-step>
           <display-octave>5</display-octave>
         </unpitched>
         <duration>6</duration>
@@ -19294,7 +19295,7 @@
       </note>
       <note>
         <unpitched>
-          <display-step>G</display-step>
+          <display-step>E</display-step>
           <display-octave>5</display-octave>
         </unpitched>
         <duration>4</duration>
@@ -19319,7 +19320,7 @@
       <note>
         <chord />
         <unpitched>
-          <display-step>G</display-step>
+          <display-step>E</display-step>
           <display-octave>5</display-octave>
         </unpitched>
         <duration>6</duration>
@@ -19350,7 +19351,7 @@
       <note>
         <chord />
         <unpitched>
-          <display-step>G</display-step>
+          <display-step>E</display-step>
           <display-octave>5</display-octave>
         </unpitched>
         <duration>6</duration>
@@ -19396,7 +19397,7 @@
       <note>
         <chord />
         <unpitched>
-          <display-step>A</display-step>
+          <display-step>G</display-step>
           <display-octave>5</display-octave>
         </unpitched>
         <duration>4</duration>
@@ -19445,7 +19446,7 @@
       <note>
         <chord />
         <unpitched>
-          <display-step>A</display-step>
+          <display-step>G</display-step>
           <display-octave>5</display-octave>
         </unpitched>
         <duration>6</duration>
@@ -19518,7 +19519,7 @@
       <note>
         <chord />
         <unpitched>
-          <display-step>A</display-step>
+          <display-step>G</display-step>
           <display-octave>5</display-octave>
         </unpitched>
         <duration>6</duration>
@@ -19550,7 +19551,7 @@
       <note>
         <chord />
         <unpitched>
-          <display-step>A</display-step>
+          <display-step>G</display-step>
           <display-octave>5</display-octave>
         </unpitched>
         <duration>4</duration>
@@ -19599,7 +19600,7 @@
       <note>
         <chord />
         <unpitched>
-          <display-step>A</display-step>
+          <display-step>G</display-step>
           <display-octave>5</display-octave>
         </unpitched>
         <duration>6</duration>
@@ -19631,7 +19632,7 @@
       <note>
         <chord />
         <unpitched>
-          <display-step>A</display-step>
+          <display-step>G</display-step>
           <display-octave>5</display-octave>
         </unpitched>
         <duration>2</duration>
@@ -19713,7 +19714,7 @@
       <note>
         <chord />
         <unpitched>
-          <display-step>A</display-step>
+          <display-step>G</display-step>
           <display-octave>5</display-octave>
         </unpitched>
         <duration>2</duration>
@@ -19777,7 +19778,7 @@
       <note>
         <chord />
         <unpitched>
-          <display-step>A</display-step>
+          <display-step>G</display-step>
           <display-octave>5</display-octave>
         </unpitched>
         <duration>4</duration>
@@ -19825,7 +19826,7 @@
       <note>
         <chord />
         <unpitched>
-          <display-step>A</display-step>
+          <display-step>G</display-step>
           <display-octave>5</display-octave>
         </unpitched>
         <duration>4</duration>
@@ -19867,7 +19868,7 @@
       <note>
         <chord />
         <unpitched>
-          <display-step>A</display-step>
+          <display-step>G</display-step>
           <display-octave>5</display-octave>
         </unpitched>
         <duration>4</duration>
@@ -19916,7 +19917,7 @@
       <note>
         <chord />
         <unpitched>
-          <display-step>A</display-step>
+          <display-step>G</display-step>
           <display-octave>5</display-octave>
         </unpitched>
         <duration>6</duration>
@@ -19948,7 +19949,7 @@
       <note>
         <chord />
         <unpitched>
-          <display-step>A</display-step>
+          <display-step>G</display-step>
           <display-octave>5</display-octave>
         </unpitched>
         <duration>4</duration>
@@ -19996,7 +19997,7 @@
       <note>
         <chord />
         <unpitched>
-          <display-step>A</display-step>
+          <display-step>G</display-step>
           <display-octave>5</display-octave>
         </unpitched>
         <duration>4</duration>
@@ -20046,7 +20047,7 @@
       <note>
         <chord />
         <unpitched>
-          <display-step>A</display-step>
+          <display-step>G</display-step>
           <display-octave>5</display-octave>
         </unpitched>
         <duration>4</duration>
@@ -20114,7 +20115,7 @@
       <note>
         <chord />
         <unpitched>
-          <display-step>A</display-step>
+          <display-step>G</display-step>
           <display-octave>5</display-octave>
         </unpitched>
         <duration>2</duration>
@@ -20192,7 +20193,7 @@
       <note>
         <chord />
         <unpitched>
-          <display-step>A</display-step>
+          <display-step>G</display-step>
           <display-octave>5</display-octave>
         </unpitched>
         <duration>6</duration>

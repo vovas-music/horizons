@@ -56,6 +56,15 @@ For a new song,
 has an empty session, eleven track templates, eleven effect chains and the same
 12 plug-ins. Install only one copy of each plug-in.
 
+## Player books
+
+[Drum kit](Parts/Horizons-Drums.pdf) · [Drum MIDI](Parts/Horizons-Drums.mid) ·
+[Guitar and bass notation](Parts/Horizons-Notation.pdf) ·
+[E standard TAB](Parts/Horizons-TAB-E.pdf) ·
+[C♯ standard TAB](Parts/Horizons-TAB-Cs.pdf) ·
+[Bass TAB](Parts/Horizons-TAB-Bass.pdf) ·
+[Ensemble score](Parts/Ensemble/Horizons-Score.pdf)
+
 ## Installation details
 
 [setup.py](setup.py) downloads only missing groups into a temporary directory.
@@ -76,7 +85,7 @@ Match REAPER's architecture. Use `--platform x86_64-macos` for Intel REAPER
 under Rosetta. Linux x86-64 was tested in REAPER 7.86. Windows and macOS builds
 have no publisher signature or Apple notarization and have not been tested on
 native hosts. See the
-[native build instructions](https://github.com/vzakharov/vovazakharov.com/tree/7156e91ecec0e20d75eaacfd790fdd35927130c4/studio)
+[native build instructions](https://github.com/vzakharov/vovazakharov.com/tree/57db0c5f8c017084a0457fb4c289d4ea34205369/studio)
 if the host blocks a binary.
 
 For an offline install, use `--archives PATH` with these original ZIPs in one
@@ -98,7 +107,7 @@ folder. For a manual install, copy the following contents.
 paths and the guide envelope. [Source/notes](Source/notes) contains one file per
 performance. Each line gives start and end in seconds, MIDI pitch and velocity.
 The
-[exporter](https://github.com/vzakharov/vovazakharov.com/blob/7156e91ecec0e20d75eaacfd790fdd35927130c4/studio/hybrid.py)
+[exporter](https://github.com/vzakharov/vovazakharov.com/blob/57db0c5f8c017084a0457fb4c289d4ea34205369/studio/hybrid.py)
 writes **Hybrid.RPP**, **Live.RPP**, **Horizons.mid** and **switch.lua** from
 these files. The rendered audio is a separate input. Changing notes changes live
 playback. Changes saved in REAPER stay in that project and do not write back to
@@ -116,7 +125,7 @@ before running them. For offline use add
 `--studio /path/to/vovazakharov.com/studio` at the pinned revision. Choose a new
 output directory each time. Open the live project there, or copy the generated
 hybrid project beside the audio under a new name. The
-[engraving commands](https://github.com/vzakharov/vovazakharov.com/tree/7156e91ecec0e20d75eaacfd790fdd35927130c4/studio/songs/horizons#band-score-and-tablature-from-the-session)
+[engraving commands](https://github.com/vzakharov/vovazakharov.com/tree/57db0c5f8c017084a0457fb4c289d4ea34205369/studio/songs/horizons#band-score-and-tablature-from-the-session)
 use the very same Source folder.
 
 For the listening master, render the whole Detail or default Hybrid project from
