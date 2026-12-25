@@ -1,0 +1,52 @@
+HORIZONS  /  Vova Zakharov
+Guitar, bass and drum parts  ·  A minor  ·  12/8  ·  dotted quarter ≈ 123
+
+Choose a reading format
+
+  Horizons-TAB-E.pdf        E standard, six strings      E A D G B E
+  Horizons-TAB-Cs.pdf       C♯ standard, six strings     C♯ F♯ B E G♯ C♯
+  Horizons-TAB-Bass.pdf     Drop A, five strings         A E A D G
+  Horizons-Notation.pdf     Staff notation for three guitars and bass
+  Horizons-Drums.pdf        Two-page drum chart with a kit key
+
+The tunings run from lowest to highest. Both guitar books sound in the
+original key without a capo. On bass, lower the B string to A0. The open
+third string is A1. Guitar and bass sound one octave below the notes on
+the conventional staff.
+
+Find your part
+
+  Pages 1–2   I      Picked guitar and lead
+  Pages 3–4   II     Rhythm guitar
+  Page 5      III    Low guitar double, bars 65–72
+  Pages 6–7          Bass in the notation book, also a separate TAB book
+
+Page numbers in the footer start over for each player. The individual
+PDFs use file numbers 1 to 4 in the same order. The left and right rhythm
+takes share a line. The lead part gives the main melody. Its lower octave
+can be overdubbed separately.
+
+Stems, rests and ties show the rhythm directly on the TAB. Hold through
+a tie without picking again. A number above a long rest counts the bars
+to wait. The section labels include times in the recording. The break
+begins at bar 65, about two minutes and five seconds in.
+
+Count four dotted-quarter beats in 12/8. Short syncopations use a single
+quarter or dotted quarter. At bar 49 hold the opening chord across the
+midpoint. The tie marks where beat three starts. In bar 51 play the two
+dotted-quarter chords as separate strokes.
+
+Drums
+
+The upper stems show the hands and the lower stems show the kick. Count
+four beats of three eighths. Turn the page after the crash in bar 33.
+Count seven empty bars before F. Horizons-Drums.musicxml is the editable
+percussion chart. Horizons-Drums.mid retains the performed timing of the
+drum track. The stand part is also in the ensemble parts book.
+
+Edit the parts
+
+Each MusicXML 4.0 file covers all 86 bars. The three tablature files
+carry string numbers, tunings and frets. The conventional score contains
+four parts at written pitch with playback transposition. Use the LilyPond
+2.24.4 sources to reproduce the individual print layouts.
